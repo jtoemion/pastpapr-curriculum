@@ -1,0 +1,26 @@
+{
+  "className": "El-John Curriculum",
+  "subject": "Math",
+  "grade": "2",
+  "section": "Personal",
+  "studentIds": ["TKSunnzqsKA4jqodJE55"],
+  "topics": [
+    {
+      "title": "Algebra",
+      "color": "#4F46E5",
+      "subtopics": [
+        {
+          "title": "El01-Algebra",
+          "duration": 1500,
+          "sourceQuizIds": [
+            "g5f9YZLSXCdzVvrzIkyI",
+            "mOYs5bVJhUCGmQ34sDmL",
+            "ZVjcTdXIVuCPHQgrE1ZU"
+          ],
+          "pickCount": 10,
+          "pickFromStart": true
+        }
+      ]
+    }
+  ]
+}

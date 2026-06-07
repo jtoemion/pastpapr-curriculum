@@ -1,0 +1,1282 @@
+
+=== A-001 ALGEBRA (0YzzsB1Gpmq6B3g7nByB) — grade=2, n=20 ===
+Q1. Tiga kali suatu bilangan $x$ ditambah dengan 4 menghasilkan 19. Persamaan yang benar adalah...
+   A. $3x + 4 = 19$
+   B. $3(x + 4) = 19$
+   C. $x^3 + 4 = 19$
+   D. $4x + 3 = 19$
+   → A. $3x + 4 = 19$
+Q2. Lima kali selisih antara $x$ dan 2 adalah 25. Bentuk aljabarnya adalah...
+   A. $5x - 2 = 25$
+   B. $x - 10 = 25$
+   C. $5(x - 2) = 25$
+   D. $5(2 - x) = 25$
+   → C. $5(x - 2) = 25$
+Q3. Kuadrat dari selisih $x$ dan 3 adalah 16. Persamaan yang tepat adalah...
+   A. $x^2 - 3 = 16$
+   B. $x - 3^2 = 16$
+   C. $(x - 3)^2 = 16$
+   D. $x^2 - 3^2 = 16$
+   → C. $(x - 3)^2 = 16$
+Q4. Delapan lebihnya dari hasil bagi $y$ dengan 4 adalah 12. Persamaannya adalah...
+   A. $\frac{y+8}{4} = 12$
+   B. $\frac{y}{4} + 8 = 12$
+   C. $8y + 4 = 12$
+   D. $y + \frac{8}{4} = 12$
+   → B. $\frac{y}{4} + 8 = 12$
+Q5. Tujuh kurangnya dari dua kali $k$ adalah 15. Kalimat matematika yang sesuai adalah...
+   A. $7 - 2k = 15$
+   B. $2(k - 7) = 15$
+   C. $2k - 7 = 15$
+   D. $k^2 - 7 = 15$
+   → C. $2k - 7 = 15$
+Q6. Jumlah dari suatu bilangan $x$ dan kuadratnya adalah 30. Persamaannya adalah...
+   A. $x + 2x = 30$
+   B. $x + x^2 = 30$
+   C. $x^2 + x^2 = 30$
+   D. $(x + x)^2 = 30$
+   → B. $x + x^2 = 30$
+Q7. Hasil kali dari $p$ dan $q$ kemudian dibagi dengan 5 menghasilkan 10. Bentuknya adalah...
+   A. $\frac{p+q}{5} = 10$
+   B. $\frac{pq}{5} = 10$
+   C. $5pq = 10$
+   D. $p + \frac{q}{5} = 10$
+   → B. $\frac{pq}{5} = 10$
+Q8. Umur Andi ($A$) adalah 10 tahun lebih muda dari dua kali umur Budi ($B$). Maka...
+   A. $A = 2B + 10$
+   B. $A = 2B - 10$
+   C. $A = 10 - 2B$
+   D. $2A = B - 10$
+   → B. $A = 2B - 10$
+Q9. Luas persegi panjang dengan lebar $w$ dan panjang 2 cm lebih dari lebarnya adalah...
+   A. $L = w + (w + 2)$
+   B. $L = w(w + 2)$
+   C. $L = w(2w)$
+   D. $L = 2(w + 2)$
+   → B. $L = w(w + 2)$
+Q10. Dua bilangan ganjil berurutan dapat dinyatakan sebagai...
+   A. $n, n+1$
+   B. $n, n+2$
+   C. $2n, 2n+2$
+   D. $n, 2n$
+   → B. $n, n+2$
+Q11. Harga 3 buah pena ($x$) dan 2 buku ($y$) adalah Rp25.000. Persamaannya adalah...
+   A. $3x + 2y = 25000$
+   B. $2x + 3y = 25000$
+   C. $x^3 + y^2 = 25000$
+   D. $5(x+y) = 25000$
+   → A. $3x + 2y = 25000$
+Q12. Sebesar 15% dari suatu bilangan $x$ adalah 45. Kalimat matematikanya adalah...
+   A. $0.15x = 45$
+   B. $15x = 45$
+   C. $\frac{x}{15} = 45$
+   D. $x + 0.15 = 45$
+   → A. $0.15x = 45$
+Q13. Jumlah dari suatu bilangan $x$ dan kebalikannya (reciprocal) adalah 2. Persamaannya...
+   A. $x + (-x) = 2$
+   B. $x + \frac{1}{x} = 2$
+   C. $x - \frac{1}{x} = 2$
+   D. $x \cdot \frac{1}{x} = 2$
+   → B. $x + \frac{1}{x} = 2$
+Q14. Jarak yang ditempuh dengan kecepatan $v$ selama waktu $t$ adalah 100 km. Hubungannya adalah...
+   A. $v + t = 100$
+   B. $v/t = 100$
+   C. $vt = 100$
+   D. $t/v = 100$
+   → C. $vt = 100$
+Q15. Pangkat tiga (kubik) dari suatu bilangan $x$ adalah 64. Bentuknya adalah...
+   A. $3x = 64$
+   B. $x^2 = 64$
+   C. $x^3 = 64$
+   D. $\sqrt[3]{x} = 64$
+   → C. $x^3 = 64$
+Q16. Empat kali kuadrat dari $(n+1)$ adalah 100. Persamaannya adalah...
+   A. $4n + 1^2 = 100$
+   B. $4(n+1)^2 = 100$
+   C. $(4n+4)^2 = 100$
+   D. $4^2(n+1) = 100$
+   → B. $4(n+1)^2 = 100$
+Q17. Selisih antara kuadrat $x$ dan dua kali $y$ adalah 5. Persamaannya adalah...
+   A. $x^2 - 2y = 5$
+   B. $(x - 2y)^2 = 5$
+   C. $2x^2 - y = 5$
+   D. $x^2 - y^2 = 5$
+   → A. $x^2 - 2y = 5$
+Q18. Perbandingan antara $x$ dan $y$ adalah 3 banding 4. Dapat ditulis sebagai...
+   A. $x + y = 3/4$
+   B. $\frac{x}{y} = \frac{3}{4}$
+   C. $3x = 4y$
+   D. $x - y = 3/4$
+   → B. $\frac{x}{y} = \frac{3}{4}$
+Q19. Bilangan $x$ dikurangkan dari 10 hasilnya adalah 4. Persamaannya adalah...
+   A. $x - 10 = 4$
+   B. $10 - x = 4$
+   C. $10/x = 4$
+   D. $x + 4 = 10$
+   → B. $10 - x = 4$
+Q20. Rata-rata dari empat bilangan $a, b, c,$ dan $d$ adalah $M$. Persamaannya adalah...
+   A. $a+b+c+d = M$
+   B. $\frac{a+b+c+d}{4} = M$
+   C. $4(a+b+c+d) = M$
+   D. $\frac{abcd}{4} = M$
+   → B. $\frac{a+b+c+d}{4} = M$
+
+=== A- 01 ALGEBRA (96JAVOs1UO5sKSxgx6wr) — grade=2, n=20 ===
+Q32. Budi dan Andi memiliki total 48 kelereng. Budi memiliki 10 kelereng lebih banyak daripada Andi. Berapa banyak kelereng yang dimiliki Budi?
+   A. 19
+   B. 24
+   C. 29
+   D. 34
+   → C. 29
+Q33. Santi memiliki 50 stiker dan Rani memiliki 20 stiker. Berapa banyak stiker yang harus diberikan Santi kepada Rani agar jumlah stiker mereka sama?
+   A. 10
+   B. 15
+   C. 20
+   D. 30
+   → B. 15
+Q34. Umur Ayah sekarang adalah 40 tahun dan umur anaknya adalah 10 tahun. Berapa tahun lagi umur Ayah akan menjadi tepat dua kali lipat umur anaknya?
+   A. 15
+   B. 20
+   C. 25
+   D. 30
+   → B. 20
+Q35. Sebuah toko menjual buku dan pensil. Harga sebuah buku adalah 3 kali harga sebuah pensil. Jika harga 1 buku dan 2 pensil adalah Rp10.000, berapakah harga satu pensil?
+   A. Rp1.500
+   B. Rp2.000
+   C. Rp2.500
+   D. Rp3.000
+   → B. Rp2.000
+Q36. Jumlah dari tiga bilangan bulat berurutan adalah 45. Berapakah bilangan yang terbesar?
+   A. 14
+   B. 15
+   C. 16
+   D. 17
+   → C. 16
+Q37. Raka memiliki sejumlah uang. Setelah membeli 5 buah cokelat yang masing-masing seharga Rp3.000, sisa uangnya adalah Rp5.000. Berapa uang Raka mula-mula?
+   A. Rp15.000
+   B. Rp18.000
+   C. Rp20.000
+   D. Rp25.000
+   → C. Rp20.000
+Q38. Ani memberikan 4 jeruk kepada adiknya. Sekarang jumlah jeruk Ani menjadi setengah dari jumlah semula. Berapa banyak jeruk Ani mula-mula?
+   A. 4
+   B. 6
+   C. 8
+   D. 12
+   → C. 8
+Q39. Dua kantong plastik berisi total 60 kelereng. Kantong A memiliki 12 kelereng lebih sedikit dari kantong B. Berapa banyak kelereng di kantong A?
+   A. 24
+   B. 26
+   C. 28
+   D. 36
+   → A. 24
+Q40. Aku adalah sebuah bilangan. Jika aku dikalikan 4 lalu dikurangi 7, hasilnya adalah 25. Bilangan berapakah aku?
+   A. 6
+   B. 8
+   C. 9
+   D. 32
+   → B. 8
+Q41. Ibu memiliki 3 keranjang mangga dengan jumlah yang sama. Setelah memberikan 10 mangga kepada tetangga, total mangga yang tersisa adalah 50. Berapa isi setiap keranjang mula-mula?
+   A. 15
+   B. 20
+   C. 25
+   D. 30
+   → B. 20
+Q42. Keliling sebuah persegi adalah 36 cm. Berapakah panjang sisi persegi tersebut?
+   A. 6
+   B. 8
+   C. 9
+   D. 12
+   → C. 9
+Q43. Leo memiliki 15 mobil mainan lebih banyak daripada Ken. Jika Ken memiliki $x$ mobil dan total mobil mereka adalah 45, berapakah jumlah mobil Ken?
+   A. 10
+   B. 15
+   C. 20
+   D. 30
+   → B. 15
+Q44. Satu botol madu setara dengan 5 gelas madu. Jika satu botol dan satu gelas madu beratnya 1200 gram, berapa gram berat satu gelas madu?
+   A. 150
+   B. 200
+   C. 240
+   D. 300
+   → B. 200
+Q45. Seorang petani memiliki 24 ayam lebih banyak dari bebek. Jika ia menjual 10 ayam, sekarang ia memiliki ayam dua kali lebih banyak dari bebek. Berapa banyak bebek yang ia miliki?
+   A. 12
+   B. 14
+   C. 16
+   D. 24
+   → B. 14
+Q46. Kakak memberikan 5 kelereng kepada Adik. Sekarang jumlah kelereng Kakak masih 4 buah lebih banyak dari Adik. Berapa selisih kelereng mereka mula-mula?
+   A. 9
+   B. 10
+   C. 14
+   D. 15
+   → C. 14
+Q47. Tiga buah bilangan memiliki rata-rata 10. Jika bilangan kedua adalah dua kali bilangan pertama, dan bilangan ketiga adalah 15, berapakah bilangan pertama?
+   A. 5
+   B. 10
+   C. 15
+   D. 20
+   → A. 5
+Q48. Sebuah pita sepanjang 60 cm dipotong menjadi dua bagian. Bagian yang satu 10 cm lebih panjang dari bagian yang lain. Berapakah panjang bagian yang lebih pendek?
+   A. 20
+   B. 25
+   C. 30
+   D. 35
+   → B. 25
+Q49. Umur Andi 3 tahun yang lalu adalah 12 tahun. Berapakah umur Andi 5 tahun yang akan datang?
+   A. 15
+   B. 17
+   C. 20
+   D. 22
+   → C. 20
+Q50. Jika harga 2 kg apel adalah Rp50.000, berapakah harga 5 kg apel?
+   A. Rp100.000
+   B. Rp125.000
+   C. Rp150.000
+   D. Rp250.000
+   → B. Rp125.000
+Q51. Dua angka memiliki selisih 8. Jika angka yang lebih besar dibagi angka yang lebih kecil hasilnya adalah 3. Berapakah angka yang lebih kecil?
+   A. 2
+   B. 4
+   C. 6
+   D. 8
+   → B. 4
+
+=== A-011 ALGEBRA (PVA6WFZ3RyXZbGb0bhWP) — grade=2, n=20 ===
+Q1. Berapakah hasil dari $2+4+6+8+10$?
+   A. 20
+   B. 25
+   C. 30
+   D. 35
+   → C. 30
+Q2. Saat ini, Ayah 25 tahun lebih tua dari Anak. Berapa tahun perbedaan umur mereka 5 tahun lagi?
+   A. 20 tahun
+   B. 25 tahun
+   C. 30 tahun
+   D. 35 tahun
+   → B. 25 tahun
+Q3. Berapakah hasil dari $5 \times (4 + 2 - 1)$?
+   A. 15
+   B. 20
+   C. 25
+   D. 30
+   → C. 25
+Q4. Berapakah hasil dari $100 - 25 - 15$?
+   A. 40
+   B. 50
+   C. 60
+   D. 70
+   → C. 60
+Q5. Hitunglah dengan cara cepat: $7 + 6 + 3$.
+   A. 14
+   B. 15
+   C. 16
+   D. 17
+   → C. 16
+Q6. Jika $B + B = 14$, berapakah nilai $B$?
+   A. 6
+   B. 7
+   C. 8
+   D. 9
+   → B. 7
+Q7. Angka berapakah yang tepat untuk kotak kosong ini? $15 + \Box = 25$
+   A. 5
+   B. 10
+   C. 15
+   D. 20
+   → B. 10
+Q8. Jumlah umur Ali dan Budi adalah 12 tahun. Ali 4 tahun lebih tua dari Budi. Berapa umur Ali?
+   A. 4
+   B. 6
+   C. 8
+   D. 10
+   → C. 8
+Q9. Siti punya 10 pensil. Lani punya 4 pensil. Berapa pensil yang harus Siti berikan ke Lani supaya pensil mereka sama banyak?
+   A. 2
+   B. 3
+   C. 4
+   D. 6
+   → B. 3
+Q10. 1 Buku nilainya sama dengan 3 Pensil. Berapa nilai 4 Buku?
+   A. 7 Pensil
+   B. 10 Pensil
+   C. 12 Pensil
+   D. 15 Pensil
+   → C. 12 Pensil
+Q11. Cici punya 7 boneka. Dini punya 4 boneka lebih banyak dari Cici. Berapa boneka yang dimiliki Dini?
+   A. 10
+   B. 11
+   C. 12
+   D. 14
+   → B. 11
+Q12. Ada pagar sepanjang 10 meter. Setiap 2 meter dipasang tiang (termasuk di ujung pagar). Ada berapa tiang?
+   A. 4
+   B. 5
+   C. 6
+   D. 7
+   → C. 6
+Q13. Guru menunjuk siswa secara bergiliran: X, Y, Z, X, Y... Siapa yang ditunjuk pada giliran ke-7?
+   A. X
+   B. Y
+   C. Z
+   D. Tidak ada
+   → A. X
+Q14. Kamu punya koin Rp200 dan Rp500 dalam jumlah banyak. Mana jumlah uang yang TIDAK BISA dibuat dengan tepat dua koin?
+   A. Rp400
+   B. Rp700
+   C. Rp900
+   D. Rp1000
+   → C. Rp900
+Q15. Ada 7 mobil sedang antre. Mobil merah ada di urutan ke-3 dari depan. Di urutan ke berapakah mobil merah jika dihitung dari belakang?
+   A. Ke-4
+   B. Ke-5
+   C. Ke-6
+   D. Ke-7
+   → B. Ke-5
+Q16. 12 potong kue dibagikan rata ke 4 piring. Berapa potong kue di setiap piring?
+   A. 2
+   B. 3
+   C. 4
+   D. 6
+   → B. 3
+Q17. Jika $\Box - 3 = 7$, berapakah nilai $\Box$?
+   A. 4
+   B. 7
+   C. 10
+   D. 13
+   → C. 10
+Q18. Bangun manakah yang tidak memiliki sudut sama sekali?
+   A. Persegi
+   B. Segitiga
+   C. Lingkaran
+   D. Layang-layang
+   → C. Lingkaran
+Q19. Bilangan Genap + Bilangan Genap hasilnya pasti...
+   A. Ganjil
+   B. Genap
+   C. Nol
+   D. Berkoma
+   → B. Genap
+Q20. Lengkapi polanya: 5, 10, 15, 20, ...
+   A. 21
+   B. 25
+   C. 30
+   D. 35
+   → B. 25
+
+=== A-00 ALGEBRA (U678AAqLYFx6v9pgSdeX) — grade=2, n=20 ===
+Q1. Misalkan suatu bilangan adalah $x$ dan bilangan kedua adalah $y$. Jika bilangan kedua nilainya 3 lebihnya dari bilangan pertama, maka persamaannya adalah...
+   A. y = x + 3
+   B. y = x - 3
+   C. y = 3x
+   D. x = y + 3
+   → A. y = x + 3
+Q2. Bilangan $p$ adalah 5 kurangnya dari bilangan $q$. Bentuk aljabar yang tepat adalah...
+   A. p = q + 5
+   B. p = 5 - q
+   C. p = q - 5
+   D. q = p - 5
+   → C. p = q - 5
+Q3. Hasil kali dari dua bilangan $a$ dan $b$ adalah 48. Persamaan matematika yang benar adalah...
+   A. a + b = 48
+   B. a - b = 48
+   C. ab = 48
+   D. a/b = 48
+   → C. ab = 48
+Q4. Jumlah dari $x$ dan $y$ kemudian dibagi 2 menghasilkan 10. Bentuk persamaannya adalah...
+   A. x + y / 2 = 10
+   B. (x + y) / 2 = 10
+   C. x / 2 + y = 10
+   D. 2(x + y) = 10
+   → B. (x + y) / 2 = 10
+Q5. Tiga kali suatu bilangan $n$ dikurangi 7 adalah 20. Kalimat matematika yang sesuai adalah...
+   A. 3(n - 7) = 20
+   B. 3n - 7 = 20
+   C. 7 - 3n = 20
+   D. n/3 - 7 = 20
+   → B. 3n - 7 = 20
+Q6. Harga 5 buah buku tulis yang masing-masing harganya $x$ rupiah adalah Rp15.000,00. Persamaannya adalah...
+   A. x + 5 = 15000
+   B. x / 5 = 15000
+   C. 5x = 15000
+   D. 5 + x = 15000
+   → C. 5x = 15000
+Q7. Umur Ayah ($A$) adalah 25 tahun lebih tua dari umur Budi ($B$). Maka...
+   A. A = B - 25
+   B. B = A + 25
+   C. A = B + 25
+   D. A = 25B
+   → C. A = B + 25
+Q8. Suatu bilangan $k$ jika ditambah 10, hasilnya menjadi dua kali bilangan $m$. Persamaannya adalah...
+   A. k + 10 = 2m
+   B. k + 10 = m + 2
+   C. 2(k + 10) = m
+   D. k = 10 + 2m
+   → A. k + 10 = 2m
+Q9. Setengah dari bilangan $x$ dikurangi 4 sama dengan 6. Bentuk aljabarnya adalah...
+   A. 1/2(x - 4) = 6
+   B. x/2 - 4 = 6
+   C. 2x - 4 = 6
+   D. x - 1/2 = 6
+   → B. x/2 - 4 = 6
+Q10. Keliling persegi dengan sisi $s$ adalah 20 cm. Persamaan yang benar adalah...
+   A. s + 4 = 20
+   B. s^2 = 20
+   C. 4s = 20
+   D. s/4 = 20
+   → C. 4s = 20
+Q11. Selisih antara dua bilangan $x$ dan $y$ adalah 15, dengan $x$ lebih besar dari $y$. Persamaannya adalah...
+   A. x + y = 15
+   B. y - x = 15
+   C. x - y = 15
+   D. xy = 15
+   → C. x - y = 15
+Q12. Sebuah toko memberikan diskon 10% dari harga awal $H$. Harga setelah diskon menjadi $S$. Persamaannya adalah...
+   A. S = H - 0.1H
+   B. S = H - 10
+   C. S = 0.1H
+   D. S = H + 0.1H
+   → A. S = H - 0.1H
+Q13. Dua kali jumlah dari $a$ dan 5 adalah 30. Kalimat matematika yang benar adalah...
+   A. 2a + 5 = 30
+   B. 2(a + 5) = 30
+   C. a + 2(5) = 30
+   D. (a + 5)^2 = 30
+   → B. 2(a + 5) = 30
+Q14. Total kaki dari $x$ ekor ayam dan $y$ ekor kambing adalah 50. Persamaannya adalah...
+   A. x + y = 50
+   B. 2x + 4y = 50
+   C. 4x + 2y = 50
+   D. 2(x + y) = 50
+   → B. 2x + 4y = 50
+Q15. Kuadrat dari suatu bilangan $x$ dikurangi 9 sama dengan 0. Bentuk aljabarnya adalah...
+   A. 2x - 9 = 0
+   B. x^2 - 9 = 0
+   C. (x - 9)^2 = 0
+   D. x - 3 = 0
+   → B. x^2 - 9 = 0
+Q16. Tiga bilangan bulat berurutan jika dijumlahkan hasilnya 45. Jika bilangan pertama adalah $n$, maka persamaannya adalah...
+   A. n + n + n = 45
+   B. n + (n+1) + (n+2) = 45
+   C. n + 2n + 3n = 45
+   D. n(n+1)(n+2) = 45
+   → B. n + (n+1) + (n+2) = 45
+Q17. Sisa uang Budi setelah membeli $k$ buah es krim seharga Rp2.000,00 per buah dari uang Rp20.000,00 adalah...
+   A. 20000 - 2000k
+   B. 2000k - 20000
+   C. 20000 / 2000k
+   D. k(20000 - 2000)
+   → A. 20000 - 2000k
+Q18. Suatu bilangan $y$ adalah 4 kurangnya dari kuadrat bilangan $x$. Persamaannya adalah...
+   A. y = 4 - x^2
+   B. y = x^2 - 4
+   C. y = (x - 4)^2
+   D. y = 2x - 4
+   → B. y = x^2 - 4
+Q19. Hasil bagi $p$ dengan 3 kemudian ditambah 5 menghasilkan $q$. Persamaannya adalah...
+   A. 3/p + 5 = q
+   B. p/3 + 5 = q
+   C. (p + 5) / 3 = q
+   D. p + 3/5 = q
+   → B. p/3 + 5 = q
+Q20. Rata-rata dari tiga bilangan $x, y,$ dan $z$ adalah 15. Persamaannya adalah...
+   A. x + y + z = 15
+   B. (x + y + z) / 3 = 15
+   C. 3(x + y + z) = 15
+   D. xyz / 3 = 15
+   → B. (x + y + z) / 3 = 15
+
+=== A PROGRESSION 01 (rPyxbiSIPxLtydlcafJD) — grade=1, n=20 ===
+Q1. Lengkapi pola berikut: 2, 5, 8, 11, ...
+   A. 13
+   B. 14
+   C. 15
+   D. 16
+   → B. 14
+Q2. Tentukan angka selanjutnya: 20, 18, 16, 14, ...
+   A. 10
+   B. 11
+   C. 12
+   D. 13
+   → C. 12
+Q3. Berapakah angka ke-6 dari pola: 1, 2, 4, 7, 11, ...?
+   A. 15
+   B. 16
+   C. 17
+   D. 18
+   → B. 16
+Q4. Angka berikutnya dari pola: 1, 3, 1, 5, 1, 7, ... adalah?
+   A. 1
+   B. 8
+   C. 9
+   D. 10
+   → A. 1
+Q5. Pola: 1, 3, 9, 27, ... Berapakah angka selanjutnya?
+   A. 54
+   B. 81
+   C. 30
+   D. 45
+   → B. 81
+Q6. Berapa banyak titik pada pola ke-5: (●), (●●●), (●●●●●), ...?
+   A. 7
+   B. 8
+   C. 9
+   D. 11
+   → C. 9
+Q7. Lengkapi barisan Fibonacci: 1, 1, 2, 3, 5, 8, ...
+   A. 10
+   B. 11
+   C. 12
+   D. 13
+   → D. 13
+Q8. Pola: A, 2, B, 4, C, 6, D, ... Angka selanjutnya adalah?
+   A. 7
+   B. 8
+   C. E
+   D. F
+   → B. 8
+Q9. Tentukan angka berikutnya: 100, 90, 81, 73, ...
+   A. 64
+   B. 65
+   C. 66
+   D. 67
+   → C. 66
+Q10. Pola: 2, 6, 4, 12, 10, 30, ... Angka berikutnya adalah?
+   A. 28
+   B. 20
+   C. 60
+   D. 25
+   → A. 28
+Q11. Pola bilangan kuadrat: 1, 4, 9, 16, ...
+   A. 20
+   B. 24
+   C. 25
+   D. 36
+   → C. 25
+Q12. Pola: 2, 10, 4, 20, 6, 30, ... Angka selanjutnya adalah?
+   A. 8
+   B. 40
+   C. 32
+   D. 12
+   → A. 8
+Q13. Lengkapi: 1, 2, 2, 4, 8, ...
+   A. 16
+   B. 24
+   C. 32
+   D. 12
+   → C. 32
+Q14. Jika hari ini Senin, maka pola hari ke-1, ke-2, ke-3... Hari ke-8 adalah?
+   A. Senin
+   B. Selasa
+   C. Minggu
+   D. Sabtu
+   → A. Senin
+Q15. Pola: 1, 3, 6, 10, 15, ... Angka ke-7 adalah?
+   A. 21
+   B. 28
+   C. 25
+   D. 27
+   → B. 28
+Q16. Tentukan X dan Y: 5, 10, 8, 13, 11, X, Y
+   A. 16, 14
+   B. 15, 13
+   C. 14, 19
+   D. 16, 18
+   → A. 16, 14
+Q17. Pola: 1, 2, 6, 24, ... Angka berikutnya?
+   A. 48
+   B. 96
+   C. 120
+   D. 144
+   → C. 120
+Q18. Barisan bilangan prima: 2, 3, 5, 7, 11, ...
+   A. 12
+   B. 13
+   C. 15
+   D. 17
+   → B. 13
+Q19. Pola: 123, 234, 345, ...
+   A. 456
+   B. 567
+   C. 444
+   D. 450
+   → A. 456
+Q20. Pola: 1, 2, 4, 8, 16, ... Berapakah jumlah 5 angka pertama?
+   A. 30
+   B. 31
+   C. 32
+   D. 25
+   → B. 31
+
+=== A-02 PROGRESSION (mOYs5bVJhUCGmQ34sDmL) — grade=2, n=20 ===
+Q1. Berapakah angka ke-7 dari barisan berikut: 3, 7, 11, 15, ...?
+   A. 23
+   B. 27
+   C. 31
+   D. 19
+   → B. 27
+Q2. Lengkapi pola selang-seling ini: 2, 20, 4, 18, 6, 16, ...
+   A. 8
+   B. 14
+   C. 10
+   D. 12
+   → A. 8
+Q3. Tentukan nilai X dan Y: 80, 70, 61, 53, X, Y
+   A. 46, 40
+   B. 45, 38
+   C. 46, 39
+   D. 44, 37
+   → A. 46, 40
+Q4. Pola: 2, 5, 11, 23, ... Berapakah angka selanjutnya?
+   A. 45
+   B. 46
+   C. 47
+   D. 48
+   → C. 47
+Q5. Berapakah jumlah dari 5 bilangan ganjil pertama?
+   A. 15
+   B. 20
+   C. 25
+   D. 30
+   → C. 25
+Q6. Lengkapi pola: 100, 50, 25, ...
+   A. 12
+   B. 12.5
+   C. 10
+   D. 5
+   → B. 12.5
+Q7. Pola: 1, 3, 7, 15, 31, ... Angka berikutnya adalah?
+   A. 62
+   B. 63
+   C. 64
+   D. 65
+   → B. 63
+Q8. Jika pola adalah A, C, E, G, ... Huruf ke-6 adalah?
+   A. H
+   B. I
+   C. J
+   D. K
+   → D. K
+Q9. Pola: 5, 4, 8, 7, 14, 13, ... Angka selanjutnya adalah?
+   A. 12
+   B. 26
+   C. 25
+   D. 20
+   → B. 26
+Q10. Berapakah jumlah 10 angka pertama dari pola: 1, 2, 1, 2, ...?
+   A. 10
+   B. 15
+   C. 20
+   D. 25
+   → B. 15
+Q11. Pola: 1, 4, 16, 64, ... Berapakah angka ke-2 dibagi angka ke-1?
+   A. 2
+   B. 3
+   C. 4
+   D. 5
+   → C. 4
+Q12. Barisan: 2, 3, 5, 8, 12, X, 23. Berapakah X?
+   A. 16
+   B. 17
+   C. 18
+   D. 15
+   → B. 17
+Q13. Pola: 99, 88, 77, ... Angka ke-6 adalah?
+   A. 55
+   B. 44
+   C. 33
+   D. 66
+   → B. 44
+Q14. Tentukan angka berikutnya: 1, 2, 6, 24, ...
+   A. 120
+   B. 100
+   C. 48
+   D. 72
+   → A. 120
+Q15. Pola: 4, 9, 19, 39, ... Angka berikutnya?
+   A. 79
+   B. 78
+   C. 69
+   D. 59
+   → A. 79
+Q16. Berapakah angka ke-100 dari pola: 1, 2, 3, 1, 2, 3, ...?
+   A. 1
+   B. 2
+   C. 3
+   D. 0
+   → A. 1
+Q17. Pola: 2, 3, 6, 18, ... Angka berikutnya didapat dari perkalian 2 angka sebelumnya. Berapakah itu?
+   A. 36
+   B. 108
+   C. 54
+   D. 24
+   → B. 108
+Q18. Lengkapi: 10, 13, 11, 14, 12, ...
+   A. 13
+   B. 14
+   C. 15
+   D. 16
+   → C. 15
+Q19. Pola: 1, 1, 2, 3, 5, 8, ... Berapakah angka ke-8?
+   A. 13
+   B. 21
+   C. 11
+   D. 34
+   → B. 21
+Q20. Pola: 0, 7, 14, 21, ... Angka ke-11 adalah?
+   A. 70
+   B. 77
+   C. 84
+   D. 63
+   → A. 70
+
+=== A-03 PROGRESSION (kZUWokIukIKHe6vdD5CG) — grade=2, n=20 ===
+Q1. Berapakah jumlah dari barisan bilangan berikut: 1, 2, 3, 4, 5?
+   A. 10
+   B. 12
+   C. 15
+   D. 20
+   → C. 15
+Q2. Hitunglah hasil dari: 2 + 4 + 6 + 8 + 10
+   A. 20
+   B. 30
+   C. 40
+   D. 50
+   → B. 30
+Q3. Berapakah jumlah 5 bilangan ganjil pertama (1 + 3 + 5 + 7 + 9)?
+   A. 20
+   B. 24
+   C. 25
+   D. 30
+   → C. 25
+Q4. Jika ada barisan 5, 10, 15, 20. Berapakah jumlah totalnya?
+   A. 45
+   B. 50
+   C. 55
+   D. 60
+   → B. 50
+Q5. Hitunglah jumlah barisan menurun: 10 + 9 + 8 + 7 + 6
+   A. 35
+   B. 40
+   C. 45
+   D. 50
+   → B. 40
+Q6. Berapakah jumlah dari: 1 + 2 + 3 + ... + 10?
+   A. 45
+   B. 50
+   C. 55
+   D. 60
+   → C. 55
+Q7. Tentukan jumlah dari barisan: 11 + 12 + 13 + 14 + 15
+   A. 60
+   B. 65
+   C. 70
+   D. 75
+   → B. 65
+Q8. Hitunglah: 10 + 20 + 30 + 40 + 50
+   A. 120
+   B. 140
+   C. 150
+   D. 160
+   → C. 150
+Q9. Berapakah hasil dari 1 + 3 + 5 + 7 + 9 + 11?
+   A. 30
+   B. 36
+   C. 42
+   D. 49
+   → B. 36
+Q10. Hitunglah: 1 + 2 + 4 + 8 + 16
+   A. 30
+   B. 31
+   C. 32
+   D. 33
+   → B. 31
+Q11. Berapakah jumlah dari 4 bilangan genap pertama (2 + 4 + 6 + 8)?
+   A. 18
+   B. 20
+   C. 22
+   D. 24
+   → B. 20
+Q12. Jumlahkan barisan ini: 21, 22, 23
+   A. 64
+   B. 66
+   C. 68
+   D. 70
+   → B. 66
+Q13. Hitung jumlah dari: 5 + 10 + 15 + 20 + 25
+   A. 70
+   B. 75
+   C. 80
+   D. 85
+   → B. 75
+Q14. Berapakah hasil 100 + 200 + 300?
+   A. 500
+   B. 600
+   C. 700
+   D. 800
+   → B. 600
+Q15. Jumlahkan barisan Fibonacci ini: 1 + 1 + 2 + 3 + 5
+   A. 10
+   B. 11
+   C. 12
+   D. 13
+   → C. 12
+Q16. Hitung jumlah: 7 + 14 + 21
+   A. 35
+   B. 42
+   C. 49
+   D. 56
+   → B. 42
+Q17. Berapakah jumlah 3 bilangan pertama yang berakhir dengan angka 0 (10 + 20 + 30)?
+   A. 50
+   B. 60
+   C. 70
+   D. 80
+   → B. 60
+Q18. Hitung: 1 + 2 + 3 + 4 + 5 + 6
+   A. 18
+   B. 20
+   C. 21
+   D. 25
+   → C. 21
+Q19. Berapakah jumlah dari barisan: 0 + 5 + 10 + 15?
+   A. 25
+   B. 30
+   C. 35
+   D. 40
+   → B. 30
+Q20. Hitunglah: 4 + 8 + 12 + 16
+   A. 36
+   B. 40
+   C. 44
+   D. 48
+   → B. 40
+
+=== ALGEBRA 102 (ZVjcTdXIVuCPHQgrE1ZU) — grade=3, n=15 ===
+Q1. Saat ini umur Budi adalah 1/3 dari umur ayahnya. Dalam 10 tahun, umur Budi akan menjadi 1/2 dari umur ayahnya. Berapa umur ayahnya sekarang?
+   A. 20 tahun
+   B. 30 tahun
+   C. 40 tahun
+   D. 45 tahun
+   → B. 30 tahun
+Q2. Umur Santi saat ini adalah 1/5 dari umur ibunya. Dalam 10 tahun ke depan, umur Santi akan menjadi 1/3 dari umur ibunya. Berapa umur ibunya sekarang?
+   A. 40 tahun
+   B. 45 tahun
+   C. 50 tahun
+   D. 60 tahun
+   → C. 50 tahun
+Q3. Saat ini, umur Andi adalah 1/4 dari umur pamannya. 20 tahun lagi, umur Andi akan menjadi 1/2 dari umur pamannya. Berapakah umur paman Andi sekarang?
+   A. 32 tahun
+   B. 36 tahun
+   C. 40 tahun
+   D. 48 tahun
+   → C. 40 tahun
+Q4. Umur Rina adalah 1/4 dari umur ayahnya. 4 tahun lagi, umur Rina akan menjadi 1/3 dari umur ayahnya. Berapa umur ayahnya sekarang?
+   A. 24 tahun
+   B. 28 tahun
+   C. 32 tahun
+   D. 36 tahun
+   → C. 32 tahun
+Q5. Seorang anak berumur 1/6 dari umur ibunya. Dalam 2 tahun, dia akan berumur 1/4 dari umur ibunya. Berapa umur anak itu sekarang?
+   A. 2 tahun
+   B. 3 tahun
+   C. 4 tahun
+   D. 6 tahun
+   → B. 3 tahun
+Q6. Umur Dina saat ini 1/7 dari umur neneknya. Dalam 5 tahun, umur Dina menjadi 1/4 dari umur neneknya. Berapa umur neneknya sekarang?
+   A. 35 tahun
+   B. 42 tahun
+   C. 49 tahun
+   D. 56 tahun
+   → A. 35 tahun
+Q7. Saat ini umur Ayah adalah 3 kali umur anaknya. 4 tahun yang lalu, umur Ayah adalah 4 kali umur anaknya. Berapa umur Ayah sekarang?
+   A. 30 tahun
+   B. 36 tahun
+   C. 42 tahun
+   D. 48 tahun
+   → B. 36 tahun
+Q8. Umur Pak Guru adalah 4 kali umur muridnya. Dalam 16 tahun, umur Pak Guru akan menjadi 2 kali umur muridnya. Berapa umur muridnya sekarang?
+   A. 6 tahun
+   B. 8 tahun
+   C. 10 tahun
+   D. 12 tahun
+   → B. 8 tahun
+Q9. Jumlah umur Ibu dan Anak adalah 48 tahun. Jika umur Ibu adalah 3 kali umur Anak, berapakah umur Ibu?
+   A. 32 tahun
+   B. 36 tahun
+   C. 40 tahun
+   D. 42 tahun
+   → B. 36 tahun
+Q10. Perbandingan umur Kakak dan Adik adalah 5:2. Dalam 5 tahun, perbandingan umur mereka menjadi 2:1. Berapa umur Kakak sekarang?
+   A. 20 tahun
+   B. 25 tahun
+   C. 30 tahun
+   D. 35 tahun
+   → B. 25 tahun
+Q11. Selisih umur Ayah dan Anak adalah 20 tahun. Jika umur Ayah adalah 3 kali umur Anak, berapa umur Ayah?
+   A. 20 tahun
+   B. 25 tahun
+   C. 30 tahun
+   D. 35 tahun
+   → C. 30 tahun
+Q12. Umur Tomi adalah 1/3 umur ayahnya. 12 tahun lagi, umur Tomi menjadi 1/2 umur ayahnya. Berapa umur ayahnya sekarang?
+   A. 30 tahun
+   B. 36 tahun
+   C. 42 tahun
+   D. 48 tahun
+   → B. 36 tahun
+Q13. Umur Ibu adalah 3 kali umur anaknya. Dalam 15 tahun, umur Ibu akan menjadi 2 kali umur anaknya. Berapa umur Ibu sekarang?
+   A. 30 tahun
+   B. 36 tahun
+   C. 45 tahun
+   D. 54 tahun
+   → C. 45 tahun
+Q14. Umur Kakek saat ini adalah 5 kali umur cucunya. Dalam 5 tahun, umur Kakek akan menjadi 3 kali umur cucunya. Berapa umur Kakek sekarang?
+   A. 20 tahun
+   B. 25 tahun
+   C. 30 tahun
+   D. 35 tahun
+   → B. 25 tahun
+Q15. Umur Bibi adalah 4 kali umur keponakannya. Dalam 10 tahun, umur Bibi akan menjadi 2,5 kali (atau 5/2) umur keponakannya. Berapa umur Bibi sekarang?
+   A. 32 tahun
+   B. 36 tahun
+   C. 40 tahun
+   D. 44 tahun
+   → C. 40 tahun
+
+=== G3 ALGEBRA 02 (jP5VvSsn2cs29itzu5s4) — grade=3, n=15 ===
+Q1. Umur Kakek 2 kali umur Ayah. Umur Ayah 20 tahun lebih tua dari Budi. Jika umur Budi 10 tahun, berapakah jumlah umur mereka bertiga?
+   A. 90 tahun
+   B. 100 tahun
+   C. 110 tahun
+   D. 80 tahun
+   → B. 100 tahun
+Q2. Panjang Tali A adalah 3 kali panjang Tali B. Tali B 50 cm lebih pendek dari Tali C. Jika panjang Tali C adalah 100 cm, berapakah total panjang ketiga tali tersebut?
+   A. 250 cm
+   B. 300 cm
+   C. 350 cm
+   D. 400 cm
+   → B. 300 cm
+Q3. Jumlah apel di Keranjang Merah 2 kali Keranjang Biru. Keranjang Biru berisi 5 apel lebih banyak dari Keranjang Hijau. Jika Keranjang Hijau berisi 10 apel, total apel seluruhnya adalah...
+   A. 45 apel
+   B. 50 apel
+   C. 55 apel
+   D. 60 apel
+   → C. 55 apel
+Q4. Berat badan Dito 2 kali berat badan Eki. Berat Eki 10 kg lebih ringan dari Fajar. Jika berat Fajar 40 kg, total berat mereka adalah...
+   A. 120 kg
+   B. 130 kg
+   C. 140 kg
+   D. 150 kg
+   → B. 130 kg
+Q5. Jarak rumah Gilang ke sekolah 4 kali jarak rumah Hani. Jarak rumah Hani 200 meter lebih jauh dari rumah Indri. Jika rumah Indri berjarak 300 meter, total jarak mereka bertiga ke sekolah adalah...
+   A. 2.500 meter
+   B. 2.800 meter
+   C. 3.000 meter
+   D. 3.200 meter
+   → B. 2.800 meter
+Q6. Banyak kelereng Joko 3 kali kelereng Kiki. Kelereng Kiki 5 butir lebih sedikit dari kelereng Lala. Jika Lala punya 15 kelereng, jumlah kelereng mereka adalah...
+   A. 45 butir
+   B. 55 butir
+   C. 65 butir
+   D. 75 butir
+   → B. 55 butir
+Q7. Harga Topi 2 kali harga Dasi. Harga Dasi Rp 5.000 lebih murah dari harga Kaos. Jika harga Kaos Rp 25.000, berapakah total harga ketiga barang tersebut?
+   A. Rp 75.000
+   B. Rp 80.000
+   C. Rp 85.000
+   D. Rp 90.000
+   → C. Rp 85.000
+Q8. Tinggi Menara A 2 kali tinggi Menara B. Menara B 10 meter lebih tinggi dari Menara C. Jika Menara C tingginya 40 meter, jumlah tinggi ketiga menara adalah...
+   A. 180 meter
+   B. 190 meter
+   C. 200 meter
+   D. 210 meter
+   → B. 190 meter
+Q9. Banyak buku di Rak 1 setengah dari Rak 2. Rak 2 berisi 10 buku lebih banyak dari Rak 3. Jika Rak 3 berisi 30 buku, total buku adalah...
+   A. 80 buku
+   B. 85 buku
+   C. 90 buku
+   D. 100 buku
+   → C. 90 buku
+Q10. Skor game Andi 3 kali skor Budi. Skor Budi 50 poin kurang dari skor Cici. Jika skor Cici 100 poin, total skor mereka adalah...
+   A. 250 poin
+   B. 300 poin
+   C. 350 poin
+   D. 400 poin
+   → B. 300 poin
+Q11. Volume air di Ember A 2 kali Ember B. Ember B berisi 2 liter lebih banyak dari Ember C. Jika Ember C berisi 3 liter, total volume air adalah...
+   A. 15 liter
+   B. 16 liter
+   C. 18 liter
+   D. 20 liter
+   → C. 18 liter
+Q12. Lama belajar Rina 2 kali lama belajar Susi. Susi belajar 30 menit lebih lama dari Tini. Jika Tini belajar selama 60 menit, total waktu belajar mereka adalah...
+   A. 300 menit
+   B. 330 menit
+   C. 360 menit
+   D. 390 menit
+   → B. 330 menit
+Q13. Banyak pengunjung Hari Minggu 3 kali Hari Senin. Pengunjung Hari Senin 50 orang lebih sedikit dari Hari Selasa. Jika Hari Selasa ada 150 pengunjung, total pengunjung tiga hari itu adalah...
+   A. 450 orang
+   B. 500 orang
+   C. 550 orang
+   D. 600 orang
+   → C. 550 orang
+Q14. Panjang Persegi Panjang A 2 kali Lebar B. Lebar B 4 cm lebih pendek dari Tinggi C. Jika Tinggi C adalah 10 cm, berapakah jumlah ketiga ukuran tersebut?
+   A. 24 cm
+   B. 26 cm
+   C. 28 cm
+   D. 30 cm
+   → C. 28 cm
+Q15. Uang Saku Andi 4 kali Uang Saku Bayu. Uang Saku Bayu Rp 2.000 lebih banyak dari Uang Saku Candra. Jika Uang Saku Candra Rp 3.000, total uang saku mereka adalah...
+   A. Rp 25.000
+   B. Rp 28.000
+   C. Rp 30.000
+   D. Rp 32.000
+   → B. Rp 28.000
+
+=== G2-03 VENN (t736Q3Sse14rkv3yHtj4) — grade=2, n=20 ===
+Q1. Di sebuah taman, ada 10 anak. 6 anak suka es krim, 5 anak suka permen, dan 2 anak suka keduanya. Berapa banyak anak yang tidak suka es krim maupun permen?
+   A. 1
+   B. 2
+   C. 3
+   D. 4
+   → A. 1
+Q2. Dalam kelas yang berisi 20 siswa, 12 siswa memelihara kucing dan 10 siswa memelihara anjing. Jika 5 siswa memelihara keduanya, berapa banyak siswa yang tidak memelihara kucing maupun anjing?
+   A. 2
+   B. 3
+   C. 5
+   D. 7
+   → B. 3
+Q3. Ada 15 orang di toko buku. 8 orang membeli komik, 9 orang membeli novel. Semua orang membeli setidaknya satu buku. Berapa banyak orang yang membeli komik DAN novel?
+   A. 1
+   B. 2
+   C. 3
+   D. 4
+   → B. 2
+Q4. Dalam kelompok berisi 30 atlet, 18 orang suka basket dan 15 orang suka voli. Jika 7 orang tidak suka keduanya, berapa banyak atlet yang hanya suka basket?
+   A. 8
+   B. 10
+   C. 11
+   D. 13
+   → A. 8
+Q5. Himpunan A = {2, 4, 6, 8, 10} dan Himpunan B = {1, 2, 3, 4, 5}. Berapa banyak anggota dari A ∩ B?
+   A. 1
+   B. 2
+   C. 3
+   D. 5
+   → B. 2
+Q6. Dalam suatu pesta, 25 orang minum jus jeruk, 20 orang minum jus apel, dan 10 orang minum keduanya. Jika setiap tamu minum setidaknya satu jenis jus, berapa total tamu di pesta tersebut?
+   A. 35
+   B. 45
+   C. 55
+   D. 30
+   → A. 35
+Q7. Himpunan S = {1, 2, 3, ..., 10}. A = {bilangan prima kurang dari 10}. Berapa banyak anggota di luar A (A') dalam semesta S?
+   A. 4
+   B. 5
+   C. 6
+   D. 7
+   → C. 6
+Q8. Sebanyak 40 siswa disurvei. 22 siswa suka Matematika, 18 suka IPA, dan 10 tidak suka keduanya. Berapa banyak siswa yang suka Matematika DAN IPA?
+   A. 8
+   B. 10
+   C. 12
+   D. 14
+   → B. 10
+Q9. Di sebuah klub olahraga, 50% anggota bermain tenis, 40% bermain golf, dan 20% tidak bermain keduanya. Berapa persen anggota yang bermain tenis dan golf?
+   A. 10%
+   B. 20%
+   C. 30%
+   D. 40%
+   → A. 10%
+Q10. Jika n(A) = 15, n(B) = 20, dan n(A ∪ B) = 30, hitunglah n(A ∩ B).
+   A. 5
+   B. 10
+   C. 15
+   D. 25
+   → A. 5
+Q11. Sebuah kelas memiliki 40 siswa. 25 siswa mengikuti kursus Bahasa Inggris, 20 mengikuti kursus Mandarin, dan 5 tidak mengikuti keduanya. Berapa banyak siswa yang HANYA mengikuti kursus Mandarin?
+   A. 5
+   B. 10
+   C. 15
+   D. 20
+   → B. 10
+Q12. Di sebuah kantin, 30 siswa memesan nasi goreng, 25 memesan mie ayam. 12 siswa memesan keduanya. Berapa banyak siswa yang memesan nasi goreng atau mie ayam?
+   A. 43
+   B. 55
+   C. 67
+   D. 37
+   → A. 43
+Q13. Dalam kelompok 60 orang, 35 orang suka membaca, 30 orang suka menulis, dan 10 orang tidak suka keduanya. Berapa banyak yang suka membaca tetapi TIDAK suka menulis?
+   A. 15
+   B. 20
+   C. 25
+   D. 30
+   → B. 20
+Q14. Himpunan P adalah faktor dari 12. Himpunan Q adalah faktor dari 18. Berapa banyak anggota di P ∩ Q?
+   A. 2
+   B. 3
+   C. 4
+   D. 6
+   → C. 4
+Q15. Di sebuah sekolah, 100 siswa disurvei. 60 suka Musik, 50 suka Seni, dan 20 tidak suka keduanya. Berapa banyak siswa yang hanya suka Seni?
+   A. 10
+   B. 20
+   C. 30
+   D. 40
+   → B. 20
+Q16. Dari 50 orang, 25 suka kopi, 20 suka teh. Jika 10 orang suka keduanya, berapa banyak orang yang tidak suka kopi maupun teh?
+   A. 5
+   B. 10
+   C. 15
+   D. 20
+   → C. 15
+Q17. Dalam sebuah klub, 40 orang bisa bicara bahasa Indonesia, 25 bisa bahasa Inggris, dan 15 bisa keduanya. Jika ada 10 orang tidak bisa keduanya, berapa total anggota klub?
+   A. 50
+   B. 60
+   C. 70
+   D. 80
+   → B. 60
+Q18. Himpunan K = {bilangan genap antara 1 dan 20}. Himpunan L = {bilangan kelipatan 4 antara 1 dan 20}. Mana pernyataan yang benar?
+   A. K ∩ L = ∅
+   B. L ⊂ K
+   C. K ⊂ L
+   D. K = L
+   → B. L ⊂ K
+Q19. Ada 80 anak. 45 suka renang, 40 suka lari, dan 15 tidak suka keduanya. Berapa banyak anak yang suka lari tapi tidak suka renang?
+   A. 15
+   B. 20
+   C. 25
+   D. 30
+   → B. 20
+Q20. Dalam survei 120 orang, 70 orang berlangganan koran, 65 majalah, dan 10 tidak berlangganan keduanya. Berapa banyak yang berlangganan KEDUANYA?
+   A. 15
+   B. 20
+   C. 25
+   D. 30
+   → C. 25
+
+=== G2-02 VENN (hRW9AQhEuapPLJ8QdeaL) — grade=2, n=20 ===
+Q1. Di sebuah taman, ada 10 anak. 6 anak suka es krim, 5 anak suka permen, dan 2 anak suka keduanya. Berapa banyak anak yang tidak suka es krim maupun permen?
+   A. 1
+   B. 2
+   C. 3
+   D. 4
+   → A. 1
+Q2. Dalam kelas yang berisi 20 siswa, 12 siswa memelihara kucing dan 10 siswa memelihara anjing. Jika 5 siswa memelihara keduanya, berapa banyak siswa yang tidak memelihara kucing maupun anjing?
+   A. 2
+   B. 3
+   C. 5
+   D. 7
+   → B. 3
+Q3. Ada 15 orang di toko buku. 8 orang membeli komik, 9 orang membeli novel. Semua orang membeli setidaknya satu buku. Berapa banyak orang yang membeli komik DAN novel?
+   A. 1
+   B. 2
+   C. 3
+   D. 4
+   → C. 3
+Q4. Dalam kelompok berisi 30 atlet, 18 orang suka basket dan 15 orang suka voli. Jika 7 orang tidak suka keduanya, berapa banyak atlet yang hanya suka basket?
+   A. 8
+   B. 10
+   C. 11
+   D. 13
+   → A. 8
+Q5. Himpunan A = {2, 4, 6, 8, 10} dan Himpunan B = {1, 2, 3, 4, 5}. Berapa banyak anggota dari $A \cap B$?
+   A. 1
+   B. 2
+   C. 3
+   D. 5
+   → B. 2
+Q6. Dalam suatu pesta, 25 orang minum jus jeruk, 20 orang minum jus apel, dan 10 orang minum keduanya. Jika setiap tamu minum setidaknya satu jenis jus, berapa total tamu di pesta tersebut?
+   A. 35
+   B. 45
+   C. 55
+   D. 30
+   → A. 35
+Q7. Himpunan S = {1, 2, 3, ..., 10}. A = {bilangan prima kurang dari 10}. Berapa banyak anggota di luar A (A') dalam semesta S?
+   A. 4
+   B. 5
+   C. 6
+   D. 7
+   → C. 6
+Q8. Sebanyak 40 siswa disurvei. 22 siswa suka Matematika, 18 suka IPA, dan 10 tidak suka keduanya. Berapa banyak siswa yang suka Matematika DAN IPA?
+   A. 8
+   B. 10
+   C. 12
+   D. 14
+   → B. 10
+Q9. Di sebuah klub olahraga, 50% anggota bermain tenis, 40% bermain golf, dan 20% tidak bermain keduanya. Berapa persen anggota yang bermain tenis dan golf?
+   A. 10%
+   B. 20%
+   C. 30%
+   D. 40%
+   → A. 10%
+Q10. Jika n(A) = 15, n(B) = 20, dan n(A ∪ B) = 30, hitunglah n(A ∩ B).
+   A. 5
+   B. 10
+   C. 15
+   D. 25
+   → A. 5
+Q11. Sebuah kelas memiliki 40 siswa. 25 siswa mengikuti kursus Bahasa Inggris, 20 mengikuti kursus Mandarin, dan 5 tidak mengikuti keduanya. Berapa banyak siswa yang HANYA mengikuti kursus Mandarin?
+   A. 5
+   B. 10
+   C. 15
+   D. 20
+   → B. 10
+Q12. Di sebuah kantin, 30 siswa memesan nasi goreng, 25 memesan mie ayam. 12 siswa memesan keduanya. Berapa banyak siswa yang memesan nasi goreng atau mie ayam?
+   A. 43
+   B. 55
+   C. 67
+   D. 37
+   → A. 43
+Q13. Dalam kelompok 60 orang, 35 orang suka membaca, 30 orang suka menulis, dan 10 orang tidak suka keduanya. Berapa banyak yang suka membaca tetapi TIDAK suka menulis?
+   A. 15
+   B. 20
+   C. 25
+   D. 30
+   → B. 20
+Q14. Himpunan P adalah faktor dari 12. Himpunan Q adalah faktor dari 18. Berapa banyak anggota di $P \cap Q$?
+   A. 2
+   B. 3
+   C. 4
+   D. 6
+   → C. 4
+Q15. Di sebuah sekolah, 100 siswa disurvei. 60 suka Musik, 50 suka Seni, dan 20 tidak suka keduanya. Berapa banyak siswa yang hanya suka Seni?
+   A. 10
+   B. 20
+   C. 30
+   D. 40
+   → B. 20
+Q16. Dari 50 orang, 25 suka kopi, 20 suka teh. Jika 10 orang suka keduanya, berapa banyak orang yang tidak suka kopi maupun teh?
+   A. 5
+   B. 10
+   C. 15
+   D. 20
+   → C. 15
+Q17. Dalam sebuah klub, 40 orang bisa bicara bahasa Indonesia, 25 bisa bahasa Inggris, dan 15 bisa keduanya. Jika ada 10 orang tidak bisa keduanya, berapa total anggota klub?
+   A. 50
+   B. 60
+   C. 70
+   D. 80
+   → B. 60
+Q18. Himpunan K = {bilangan genap antara 1 dan 20}. Himpunan L = {bilangan kelipatan 4 antara 1 dan 20}. Mana pernyataan yang benar?
+   A. $K \cap L = \emptyset$
+   B. $L \subset K$
+   C. $K \subset L$
+   D. K = L
+   → B. $L \subset K$
+Q19. Ada 80 anak. 45 suka renang, 40 suka lari, dan 15 tidak suka keduanya. Berapa banyak anak yang suka lari tapi tidak suka renang?
+   A. 15
+   B. 20
+   C. 25
+   D. 30
+   → B. 20
+Q20. Dalam survei 120 orang, 70 orang berlangganan koran, 65 majalah, dan 10 tidak berlangganan keduanya. Berapa banyak yang berlangganan KEDUANYA?
+   A. 15
+   B. 20
+   C. 25
+   D. 30
+   → C. 25

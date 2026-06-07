@@ -1,0 +1,27 @@
+{
+  "className": "Keenan-Curriculum",
+  "subject": "Math",
+  "grade": "1",
+  "section": "Personal",
+  "studentIds": ["rIonhb0aqNclnbSeeNRU"],
+  "topics": [
+    {
+      "title": "IOB",
+      "color": "#DC2626",
+      "subtopics": [
+        {
+          "title": "Ke01-IOB",
+          "duration": 1500,
+          "sourceQuizIds": [
+            "0QMCQEJCU2yfZEBpFeK8",
+            "Mo5rIfcaFhvaSf4UEbxi",
+            "wIAQzFqaGajFxJ2QvwLG",
+            "wqxIeSOzoWa9pnB44rMO"
+          ],
+          "pickCount": 10,
+          "pickFromStart": true
+        }
+      ]
+    }
+  ]
+}

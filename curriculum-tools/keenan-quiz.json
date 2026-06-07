@@ -1,0 +1,189 @@
+{
+  "type": "practice",
+  "title": "Ke01-IOB",
+  "subject": "Math",
+  "grade": "1",
+  "difficulty": "Medium",
+  "duration": 1500,
+  "questionCount": 10,
+  "questions": [
+    {
+      "_sourceQuizId": "0QMCQEJCU2yfZEBpFeK8",
+      "_sourceTitle": "G1 IOB 04",
+      "_originalId": 1,
+      "id": 1,
+      "id_q": "Hitunglah $18 + 6 - 7 = $",
+      "en_q": "Calculate $18 + 6 - 7 = $",
+      "options": [
+        "15",
+        "17",
+        "19",
+        "21"
+      ],
+      "ans": 1,
+      "id_exp": "$18 + 6 = 24$, lalu $24 - 7 = 17$.",
+      "en_exp": "$18 + 6 = 24$, then $24 - 7 = 17$."
+    },
+    {
+      "_sourceQuizId": "0QMCQEJCU2yfZEBpFeK8",
+      "_sourceTitle": "G1 IOB 04",
+      "_originalId": 2,
+      "id": 2,
+      "id_q": "Manakah gambar yang tepat untuk mengisi bagian yang kosong? (ΠΠΟΔΗ)",
+      "en_q": "Which image correctly fills the empty part?",
+      "options": [
+        "https://imgur.com/EoXZDl1.png",
+        "https://imgur.com/2yKRzE6.png",
+        "https://imgur.com/2u9V3FY.png",
+        "https://imgur.com/fl78qXr.png"
+      ],
+      "ans": 0,
+      "id_exp": "Pola urutan bentuk mengikuti pola tertentu; pilihan B melengkapi urutan dengan benar.",
+      "en_exp": "The sequence of shapes follows a specific pattern; option B correctly completes the sequence."
+    },
+    {
+      "_sourceQuizId": "0QMCQEJCU2yfZEBpFeK8",
+      "_sourceTitle": "G1 IOB 04",
+      "_originalId": 3,
+      "id": 3,
+      "id_q": "Berapakah nilai B dari $5 + B = 9 + 7$?",
+      "en_q": "What is the value of B from $5 + B = 9 + 7$?",
+      "options": [
+        "8",
+        "10",
+        "11",
+        "16"
+      ],
+      "ans": 2,
+      "id_exp": "$9 + 7 = 16$, sehingga $5 + B = 16$, maka $B = 16 - 5 = 11$.",
+      "en_exp": "$9 + 7 = 16$, so $5 + B = 16$, thus $B = 16 - 5 = 11$."
+    },
+    {
+      "_sourceQuizId": "0QMCQEJCU2yfZEBpFeK8",
+      "_sourceTitle": "G1 IOB 04",
+      "_originalId": 4,
+      "id": 4,
+      "id_q": "Hitunglah jumlah apel pada gambar di atas!",
+      "en_q": "Calculate the total apples shown in the image above!",
+      "options": [
+        "10",
+        "8",
+        "12",
+        "6"
+      ],
+      "ans": 1,
+      "id_exp": "Jumlahkan semua apel yang terlihat pada gambar; totalnya adalah 8",
+      "en_exp": "Count all the apples shown in the image; the total is 8"
+    },
+    {
+      "_sourceQuizId": "0QMCQEJCU2yfZEBpFeK8",
+      "_sourceTitle": "G1 IOB 04",
+      "_originalId": 5,
+      "id": 5,
+      "id_q": "Hitunglah $35 - 9 + 14 = $",
+      "en_q": "Calculate $35 - 9 + 14 = $",
+      "options": [
+        "38",
+        "40",
+        "42",
+        "44"
+      ],
+      "ans": 1,
+      "id_exp": "$35 - 9 = 26$, lalu $26 + 14 = 40$.",
+      "en_exp": "$35 - 9 = 26$, then $26 + 14 = 40$."
+    },
+    {
+      "_sourceQuizId": "0QMCQEJCU2yfZEBpFeK8",
+      "_sourceTitle": "G1 IOB 04",
+      "_originalId": 6,
+      "id": 6,
+      "id_q": "Hitunglah jumlah balon pada gambar!",
+      "en_q": "Count the total number of balloons in the image!",
+      "options": [
+        "38",
+        "36",
+        "37",
+        "35"
+      ],
+      "ans": 2,
+      "id_exp": "Hitung semua balon dalam gambar dengan teliti; totalnya adalah 37.",
+      "en_exp": "Count all the balloons in the image carefully; the total is 37."
+    },
+    {
+      "_sourceQuizId": "0QMCQEJCU2yfZEBpFeK8",
+      "_sourceTitle": "G1 IOB 04",
+      "_originalId": 7,
+      "id": 7,
+      "id_q": "Berapakah jumlah tomat dan timun pada gambar?",
+      "en_q": "How many tomatoes and cucumbers are there in the image?",
+      "options": [
+        "11",
+        "10",
+        "9",
+        "7"
+      ],
+      "ans": 0,
+      "id_exp": "Hitung jumlah tomat dan timun pada gambar; totalnya adalah 11.",
+      "en_exp": "Count the tomatoes and cucumbers in the image; the total is 11."
+    },
+    {
+      "_sourceQuizId": "0QMCQEJCU2yfZEBpFeK8",
+      "_sourceTitle": "G1 IOB 04",
+      "_originalId": 8,
+      "id": 8,
+      "id_q": "Hitunglah $30 - 5 + 12 = $",
+      "en_q": "Calculate $30 - 5 + 12 = $",
+      "options": [
+        "33",
+        "35",
+        "37",
+        "39"
+      ],
+      "ans": 2,
+      "id_exp": "$30 - 5 = 25$, lalu $25 + 12 = 37$.",
+      "en_exp": "$30 - 5 = 25$, then $25 + 12 = 37$."
+    },
+    {
+      "_sourceQuizId": "0QMCQEJCU2yfZEBpFeK8",
+      "_sourceTitle": "G1 IOB 04",
+      "_originalId": 9,
+      "id": 9,
+      "id_q": "Isilah bagian yang kosong dengan dua (2) angka yang tepat! $10, 13, 16, \\ldots, \\ldots$",
+      "en_q": "Fill in the blanks with the correct two (2) numbers! $10, 13, 16, \\ldots, \\ldots$",
+      "options": [
+        "18, 20",
+        "19, 21",
+        "19, 22",
+        "20, 23"
+      ],
+      "ans": 2,
+      "id_exp": "Polanya adalah +3 setiap langkah: $10, 13, 16, 19, 22$.",
+      "en_exp": "The pattern increases by 3 each step: $10, 13, 16, 19, 22$."
+    },
+    {
+      "_sourceQuizId": "0QMCQEJCU2yfZEBpFeK8",
+      "_sourceTitle": "G1 IOB 04",
+      "_originalId": 10,
+      "id": 10,
+      "id_q": "Temukan angka terkecil! $14, 3, 27, 9, 41, 6, 18, 33, 2, 50$",
+      "en_q": "Find the smallest number! $14, 3, 27, 9, 41, 6, 18, 33, 2, 50$",
+      "options": [
+        "3",
+        "2",
+        "6",
+        "9"
+      ],
+      "ans": 1,
+      "id_exp": "Dari semua angka yang diberikan, angka terkecil adalah 2.",
+      "en_exp": "Among all the numbers given, the smallest is 2."
+    }
+  ],
+  "createdAt": {
+    "_seconds": 1780475826,
+    "_nanoseconds": 730000000
+  },
+  "updatedAt": {
+    "_seconds": 1780475826,
+    "_nanoseconds": 730000000
+  }
+}
